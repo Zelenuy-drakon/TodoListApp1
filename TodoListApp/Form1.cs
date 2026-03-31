@@ -28,7 +28,7 @@ namespace TodoListApp
             btnSaveChanges.Click += btnSaveChanges_Click;
             btnDelete.Click += btnDelete_Click;
             btnClear.Click += btnClear_Click;
-            dgvTasks.AutoGenerateColumns = true; // Автоматическое создание колонок
+            dgvTasks.AutoGenerateColumns = true;
             dgvTasks.DataSource = tasksBindingSource;
 
         }
